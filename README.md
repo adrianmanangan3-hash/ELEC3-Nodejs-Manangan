@@ -1,6 +1,7 @@
 # ELEC 3 - Node.js Activities
 
-**Student:** Adrian Romeo D. Manangan  
+**Student:** Adrian Romeo D. Manangan
+
 **Course:** ELEC 3 - Node.js
 
 This repository contains the Node.js activities for Set 1 and Set 2. It demonstrates npm setup, Node.js modules, command-line applications, a basic HTTP server, REST-style APIs, middleware, testing, and API testing tools.
