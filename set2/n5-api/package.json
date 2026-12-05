@@ -1,0 +1,10 @@
+{
+  "name": "n5-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "In-memory REST-style students API using Node.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}

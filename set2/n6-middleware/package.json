@@ -1,0 +1,10 @@
+ {
+  "name": "n6-middleware",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Students API extended with custom middleware",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
