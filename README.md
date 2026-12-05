@@ -67,3 +67,27 @@ The screenshot still needs to show subtraction and both error cases.
 ### N3
 
 ![N3 file manager output](Set1/n3-file-manager/screenshot/n3screenshot.png)
+
+### N4
+
+![N4 n4-server](set2/n4-server/screenshots/about.png)
+![N4 n4-server](set2/n4-server/screenshots/contact.png)
+![N4 n4-server](set2/n4-server/screenshots/home.png)
+![N4 n4-server](set2/n4-server/screenshots/not-found.png)
+
+### N5
+
+![N5 n5-api](set2/n5-api/screenshots/api_running.png)
+![N5 n5-api](set2/n5-api/screenshots/deletebyID.png)
+![N5 n5-api](set2/n5-api/screenshots/get.png)
+![N5 n5-api](set2/n5-api/screenshots/getbyID.png)
+![N5 n5-api](set2/n5-api/screenshots/post.png)
+![N5 n5-api](set2/n5-api/screenshots/put.png)
+
+### N6
+
+![N6 n6-middleware](set2/n6-middleware/screenshots/running_n6.png)
+![N6 n6-middleware](set2/n6-middleware/screenshots/get_n6.png)
+![N6 n6-middleware](set2/n6-middleware/screenshots/getbyid_n6.png)
+![N6 n6-middleware](set2/n6-middleware/screenshots/post_n6.png)
+![N6 n6-middleware](set2/n6-middleware/screenshots/put_n6.png)
