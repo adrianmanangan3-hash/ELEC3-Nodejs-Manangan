@@ -4,11 +4,14 @@ Name: Adrian Romeo D. Manangan | Course: ELEC 3 - Node.js
 
 ## Activities
 
-| Activity | Description                                                    | Folder                                        |
-| -------- | -------------------------------------------------------------- | --------------------------------------------- |
-| N1       | Project setup with npm, `package.json`, and installed packages | [Set1/n1-setup](Set1/n1-setup/)               |
-| N2       | Modular calculator using custom modules and `process.argv`     | [Set1/n2-calculator](Set1/n2-calculator/)     |
-| N3       | File manager using the `fs` and `path` modules                 | [Set1/n3-file-manager](Set1/n3-file-manager/) |
+| Activity | Description                                                    | Folder                                                   |
+| -------- | -------------------------------------------------------------- | -------------------------------------------------------- |
+| N1       | Project setup with npm, `package.json`, and installed packages | [Set1/n1-setup](Set1/n1-setup/)                          |
+| N2       | Modular calculator using custom modules and `process.argv`     | [Set1/n2-calculator](Set1/n2-calculator/)                |
+| N3       | File manager using the `fs` and `path` modules                 | [Set1/n3-file-manager](Set1/n3-file-manager/)            |
+| N4       | Basic HTTP server with browser pages                           | [set2/n4-server](set2/n4-server/)                        |
+| N5       | REST-style students API with CRUD endpoints                    | [set2/n5-api](set2/n5-api/)                              |
+| N6       | Students API extended with logging and JSON middleware         | [set2/n6-middleware](set2/n6-middleware/)                |
 
 N1 written answers: [N1_answers.docx](Set1/N1_answers.docx)
 
@@ -49,6 +52,33 @@ node index.js update readme-demo.txt "More text"
 node index.js list
 node index.js delete readme-demo.txt
 ```
+
+### N4
+
+```powershell
+cd set2/n4-server
+npm start
+```
+
+Open `http://localhost:8000/`, `/about`, or `/contact` in a browser. Visit `/unknown` to see the 404 page.
+
+### N5
+
+```powershell
+cd set2/n5-api
+npm start
+```
+
+The API listens at `http://localhost:8001`. Use Postman or Thunder Client to try `GET /api/students`, `GET /api/students/1`, `POST /api/students`, `PUT /api/students/1`, and `DELETE /api/students/1`. Run `npm test` to check the API.
+
+### N6
+
+```powershell
+cd set2/n6-middleware
+npm start
+```
+
+The API listens at `http://localhost:8002` and logs requests to the terminal. Use Postman or Thunder Client to try `GET /api/students`, `GET /api/students/1`, `POST /api/students`, `PUT /api/students/1`, and `DELETE /api/students/1`. Run `npm test` to check the middleware and API.
 
 ## Screenshots
 
